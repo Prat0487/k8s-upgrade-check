@@ -1,0 +1,39 @@
+{
+  "name": "k8s-upgrade-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to catch deprecated Kubernetes APIs, blocking PDBs, and upgrade risks before upgrading EKS, AKS, or GKE.",
+  "type": "module",
+  "bin": {
+    "k8s-upgrade-check": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/checker.test.mjs"
+  },
+  "keywords": [
+    "kubernetes",
+    "eks",
+    "aks",
+    "gke",
+    "upgrade",
+    "devops",
+    "platform-engineering",
+    "cli",
+    "sre"
+  ],
+  "author": "Prateek Rastogi <https://prastogidev.com>",
+  "homepage": "https://prastogidev.com/tools/upgrade-check",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Prat0487/k8s-upgrade-check.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
